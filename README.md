@@ -18,12 +18,12 @@
       <sub>Open · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarbachak+is%3Apublic+-user%3Aarbachak+is%3Aopen+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/yandex-cloud/geesefs/pull/245" title="Fix Unicode escaping in xattrs">geesefs #245</a></sub>
+      <sub><a href="https://github.com/ozontech/file.d/pull/1063" title="Fix the type logged for skipped elements in split">file.d #1063</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/avito-tech/avito-ads-sdk-go/pull/5" title="Fix ContractBuilder number validation by contract type">avito-ads-sdk-go #5</a></sub>
+      <sub><a href="https://github.com/yandex-cloud/geesefs/pull/246" title="Reject invalid values for --multipart-age">geesefs #246</a></sub>
     </td>
-    <td><sub>7</sub></td>
+    <td><sub>9</sub></td>
   </tr>
 </table>
 
