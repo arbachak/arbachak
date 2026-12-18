@@ -18,12 +18,12 @@
       <sub>Open · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarbachak+is%3Apublic+-user%3Aarbachak+is%3Aopen+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/ozontech/file.d/pull/1063" title="Fix the type logged for skipped elements in split">file.d #1063</a></sub>
+      <sub><a href="https://github.com/urfave/cli/pull/2601" title="fix: format shortOptionHandling correctly in trace output">cli #2601</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/yandex-cloud/geesefs/pull/246" title="Reject invalid values for --multipart-age">geesefs #246</a></sub>
+      <sub><a href="https://github.com/ozontech/file.d/pull/1063" title="Fix the type logged for skipped elements in split">file.d #1063</a></sub>
     </td>
-    <td><sub>7</sub></td>
+    <td><sub>8</sub></td>
   </tr>
 </table>
 
