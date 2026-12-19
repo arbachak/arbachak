@@ -18,12 +18,12 @@
       <sub>Open · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarbachak+is%3Apublic+-user%3Aarbachak+is%3Aopen+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/urfave/cli/pull/2601" title="fix: format shortOptionHandling correctly in trace output">cli #2601</a></sub>
+      <sub><a href="https://github.com/urfave/cli/pull/2607" title="fix: format nil deferErr correctly in trace output">cli #2607</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/ozontech/file.d/pull/1063" title="Fix the type logged for skipped elements in split">file.d #1063</a></sub>
+      <sub><a href="https://github.com/urfave/cli/pull/2601" title="fix: format shortOptionHandling correctly in trace output">cli #2601</a></sub>
     </td>
-    <td><sub>8</sub></td>
+    <td><sub>9</sub></td>
   </tr>
 </table>
 
