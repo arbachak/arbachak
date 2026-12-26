@@ -18,10 +18,10 @@
       <sub>Open · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarbachak+is%3Apublic+-user%3Aarbachak+is%3Aopen+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/go-telegram/bot/pull/342" title="fix(models): decode subscription period and price in ChatInviteLink">bot #342</a></sub>
+      <sub><a href="https://github.com/getkin/kin-openapi/pull/1506" title="openapi3: skip wildcard matching for incomplete media types">kin-openapi #1506</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/getkin/kin-openapi/pull/1506" title="openapi3: skip wildcard matching for incomplete media types">kin-openapi #1506</a></sub>
+      <sub><a href="https://github.com/go-telegram/bot/pull/342" title="fix(models): decode subscription period and price in ChatInviteLink">bot #342</a></sub>
     </td>
     <td><sub>9</sub></td>
   </tr>
