@@ -18,10 +18,10 @@
       <sub>Open · <a href="https://github.com/pulls?q=is%3Apr+author%3Aarbachak+is%3Apublic+-user%3Aarbachak+is%3Aopen+sort%3Aupdated-desc">All</a></sub>
     </th>
     <td>
-      <sub><a href="https://github.com/go-playground/validator/pull/1803" title="fix: accept TDCU 1ZZ for SH and add postcode patterns for AI, NR and NU">validator #1803</a></sub>
+      <sub><a href="https://github.com/labstack/echo/pull/3345" title="fix(context): check all Connection headers for the Upgrade token">echo #3345</a></sub>
     </td>
     <td>
-      <sub><a href="https://github.com/go-telegram/bot/pull/347" title="fix(models): decode the link field in PollMedia">bot #347</a></sub>
+      <sub><a href="https://github.com/go-playground/validator/pull/1803" title="fix: accept TDCU 1ZZ for SH and add postcode patterns for AI, NR and NU">validator #1803</a></sub>
     </td>
     <td><sub>12</sub></td>
   </tr>
